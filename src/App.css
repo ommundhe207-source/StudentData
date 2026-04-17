@@ -1,0 +1,97 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #e9edf2;
+}
+
+/* Main container */
+div {
+  max-width: 500px;
+  margin: 60px auto;
+  background: #f7f9fc;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Title */
+h1 {
+  text-align: center;
+  color: #2c6aa0;
+  margin-bottom: 20px;
+}
+
+/* Input + button row */
+input[type="text"] {
+  width: 65%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #cfd8e3;
+  background: #eef3f8;
+  outline: none;
+  margin-right: 10px;
+}
+
+/* Add button */
+button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(to right, #56ab2f, #3b8d1e);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+/* Table styling */
+table {
+  width: 100%;
+  margin-top: 20px;
+  border-collapse: collapse;
+}
+
+/* Remove default border look */
+table, th, tr {
+  border: none;
+}
+
+/* Row style */
+tbody tr {
+  background: #ffffff;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  display: block;
+  padding: 12px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* Student name */
+th {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 500;
+  color: #333;
+}
+
+/* Delete button */
+th button {
+  background: linear-gradient(to right, #ff4b2b, #d62828);
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+}
+
+th button:hover {
+  opacity: 0.85;
+}
+
+/* Header hidden (optional clean look) */
+thead {
+  display: none;
+}
